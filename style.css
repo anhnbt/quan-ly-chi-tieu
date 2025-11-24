@@ -1,0 +1,45 @@
+:root{--bg:#f6f7fb;--card:#ffffff;--muted:#6b7280;--accent:#2563eb;--danger:#ef4444}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:var(--bg);color:#0f172a}
+.container{max-width:1100px;margin:28px auto;padding:20px}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+h1{font-size:20px;margin:0}
+.card{background:var(--card);border-radius:12px;box-shadow:0 6px 18px rgba(12,15,30,0.06);padding:16px}
+
+/* form */
+.form-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+input[type=text], input[type=number], input[type=date], select, textarea{width:100%;padding:10px;border:1px solid #e6e9ef;border-radius:8px}
+.btn{display:inline-block;padding:10px 14px;border-radius:10px;border:0;background:var(--accent);color:#fff;font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;border:1px solid #e6e9ef;color:var(--muted)}
+.btn.danger{background:var(--danger)}
+
+/* layout */
+.row{display:flex;gap:16px;margin-top:16px}
+.col{flex:1}
+.summary{display:flex;gap:12px;flex-wrap:wrap}
+.summary .item{flex:1;padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfdff);text-align:center}
+.item h3{margin:0;font-size:16px}
+.item p{margin:8px 0 0;color:var(--muted)}
+
+.savings{flex:1;min-width:220px;padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfdff);}
+.savings input{width:100%;padding:6px;margin-top:4px;margin-bottom:6px;border:1px solid #e6e9ef;border-radius:6px;}
+.savings button{width:100%;padding:6px;margin-bottom:6px;background:var(--accent);border-radius:6px;color:#fff;border:0;cursor:pointer;}
+
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{padding:10px;text-align:left;border-bottom:1px solid #f1f4f8;font-size:14px}
+th{font-size:13px;color:var(--muted)}
+td.actions{width:120px}
+.small{font-size:13px;color:var(--muted);min-width: 50px;}
+
+footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+
+@media (max-width:880px){
+    .form-grid{grid-template-columns:repeat(2,1fr)}
+    .row{flex-direction:column}
+}
+@media (max-width: 500px) {
+    .d-none-sm {
+        display: none;
+    }
+}
